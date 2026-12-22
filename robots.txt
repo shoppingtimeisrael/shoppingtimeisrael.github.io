@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shoppingtimeisrael.github.io/sitemap.xml
