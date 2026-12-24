@@ -1,0 +1,31 @@
+# Shopping time
+
+> Shopping time is a Hebrew site with curated AliExpress home & kitchen finds for shoppers in Israel. Product links are affiliate links. Noa, the site's persona, is an AI character.
+
+Shopping time הוא אתר בעברית עם מציאות נבחרות לבית ולמטבח מ-AliExpress, לקונים בישראל.
+
+- הקישורים לחנות הם קישורי שותפים: על קנייה דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לקונה.
+- נועה היא דמות AI, לא אדם אמיתי. היא לא קנתה ולא בדקה את המוצרים.
+- המחירים בש"ח משוערים, נכונים ליום הפרסום ועשויים להשתנות. הקנייה עצמה מתבצעת בחנות.
+
+## דפים ראשיים
+
+- [דף הבית](https://shoppingtimeisrael.github.io/): כל המוצרים, עם חיפוש וסינון
+- [מדיניות פרטיות · נועה מהמטבח](https://shoppingtimeisrael.github.io/privacy.html)
+- [Privacy Policy · נועה מהמטבח](https://shoppingtimeisrael.github.io/privacy-en.html)
+- [תנאי שימוש · נועה מהמטבח](https://shoppingtimeisrael.github.io/terms.html)
+- [Terms of Use · נועה מהמטבח](https://shoppingtimeisrael.github.io/terms-en.html)
+- [הצהרת נגישות](https://shoppingtimeisrael.github.io/accessibility.html)
+- [ערוץ הטלגרם](https://t.me/shoppingtime_il): דילים יומיים
+
+## מוצרים מובילים
+
+- [מתקן לפן בלי קידוח](https://shoppingtimeisrael.github.io/p/aliexpress-1005010351898943.html): אמבטיה · ₪15
+- [מסיר כדורים חשמלי](https://shoppingtimeisrael.github.io/p/aliexpress-1005010759365907.html): ניקיון · ₪31
+- [סט מברשת אסלה](https://shoppingtimeisrael.github.io/p/aliexpress-1005010089163391.html): אמבטיה · ₪30
+- [פס לד גמיש](https://shoppingtimeisrael.github.io/p/aliexpress-1005010694627785.html): תאורה · ₪14
+- [אטבי כביסה מנירוסטה](https://shoppingtimeisrael.github.io/p/aliexpress-1005007610310854.html): ארגון ואחסון · ₪11
+- [וו שקוף נדבק לתמונות](https://shoppingtimeisrael.github.io/p/aliexpress-1005003703655237.html): ארגון ואחסון · ₪11
+- [פס לד משנה גוון](https://shoppingtimeisrael.github.io/p/aliexpress-1005007048096128.html): תאורה · ₪38
+- [שקיות זיפ קטנות](https://shoppingtimeisrael.github.io/p/aliexpress-32887851067.html): ארגון ואחסון · ₪12
+- [מנורת קריאה לספר](https://shoppingtimeisrael.github.io/p/aliexpress-1005007664059225.html): תאורה · ₪23
