@@ -1,8 +1,8 @@
 # Shopping time
 
-> Shopping time is a Hebrew site with curated AliExpress home & kitchen finds for shoppers in Israel. Product links are affiliate links. Noa, the site's persona, is an AI character.
+> Shopping time is a Hebrew site with curated AliExpress home & kitchen finds and gifts for shoppers in Israel. Product links are affiliate links. Noa, the site's persona, is an AI character.
 
-Shopping time הוא אתר בעברית עם מציאות נבחרות לבית ולמטבח מ-AliExpress, לקונים בישראל.
+Shopping time הוא אתר בעברית עם מציאות נבחרות לבית ולמטבח, וגם מתנות, מ-AliExpress, לקונים בישראל.
 
 - הקישורים לחנות הם קישורי שותפים: על קנייה דרכם אנחנו עשויים לקבל עמלה, בלי עלות נוספת לקונה.
 - נועה היא דמות AI, לא אדם אמיתי. היא לא קנתה ולא בדקה את המוצרים.
