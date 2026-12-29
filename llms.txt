@@ -10,23 +10,23 @@ Shopping time הוא אתר בעברית עם מציאות נבחרות לבית
 
 ## דפים ראשיים
 
-- [דף הבית](https://shoppingtimeisrael.github.io/): כל המוצרים, עם חיפוש וסינון
-- [מדיניות פרטיות · נועה מהמטבח](https://shoppingtimeisrael.github.io/privacy.html)
-- [Privacy Policy · נועה מהמטבח](https://shoppingtimeisrael.github.io/privacy-en.html)
-- [תנאי שימוש · נועה מהמטבח](https://shoppingtimeisrael.github.io/terms.html)
-- [Terms of Use · נועה מהמטבח](https://shoppingtimeisrael.github.io/terms-en.html)
-- [הצהרת נגישות](https://shoppingtimeisrael.github.io/accessibility.html)
+- [דף הבית](https://shoppingtimeil.com/): כל המוצרים, עם חיפוש וסינון
+- [מדיניות פרטיות · נועה מהמטבח](https://shoppingtimeil.com/privacy.html)
+- [Privacy Policy · נועה מהמטבח](https://shoppingtimeil.com/privacy-en.html)
+- [תנאי שימוש · נועה מהמטבח](https://shoppingtimeil.com/terms.html)
+- [Terms of Use · נועה מהמטבח](https://shoppingtimeil.com/terms-en.html)
+- [הצהרת נגישות](https://shoppingtimeil.com/accessibility.html)
 - [ערוץ הטלגרם](https://t.me/shoppingtime_il): דילים יומיים
 
 ## מוצרים מובילים
 
-- [מתקן לפן בלי קידוח](https://shoppingtimeisrael.github.io/p/aliexpress-1005010351898943.html): אמבטיה · ₪15
-- [מסיר כדורים חשמלי](https://shoppingtimeisrael.github.io/p/aliexpress-1005010759365907.html): ניקיון · ₪31
-- [סט מברשת אסלה](https://shoppingtimeisrael.github.io/p/aliexpress-1005010089163391.html): אמבטיה · ₪30
-- [פס לד לארון](https://shoppingtimeisrael.github.io/p/aliexpress-1005006175635887.html): תאורה · ₪61
-- [פס לד גמיש](https://shoppingtimeisrael.github.io/p/aliexpress-1005010694627785.html): תאורה · ₪14
-- [אטבי כביסה מנירוסטה](https://shoppingtimeisrael.github.io/p/aliexpress-1005007610310854.html): ארגון ואחסון · ₪11
-- [וו שקוף נדבק לתמונות](https://shoppingtimeisrael.github.io/p/aliexpress-1005003703655237.html): ארגון ואחסון · ₪11
-- [פס לד משנה גוון](https://shoppingtimeisrael.github.io/p/aliexpress-1005007048096128.html): תאורה · ₪38
-- [שקיות זיפ קטנות](https://shoppingtimeisrael.github.io/p/aliexpress-32887851067.html): ארגון ואחסון · ₪12
-- [מנורת קריאה לספר](https://shoppingtimeisrael.github.io/p/aliexpress-1005007664059225.html): תאורה · ₪23
+- [מתקן לפן בלי קידוח](https://shoppingtimeil.com/p/aliexpress-1005010351898943.html): אמבטיה · ₪15
+- [מסיר כדורים חשמלי](https://shoppingtimeil.com/p/aliexpress-1005010759365907.html): ניקיון · ₪31
+- [סט מברשת אסלה](https://shoppingtimeil.com/p/aliexpress-1005010089163391.html): אמבטיה · ₪30
+- [פס לד לארון](https://shoppingtimeil.com/p/aliexpress-1005006175635887.html): תאורה · ₪61
+- [פס לד גמיש](https://shoppingtimeil.com/p/aliexpress-1005010694627785.html): תאורה · ₪14
+- [אטבי כביסה מנירוסטה](https://shoppingtimeil.com/p/aliexpress-1005007610310854.html): ארגון ואחסון · ₪11
+- [וו שקוף נדבק לתמונות](https://shoppingtimeil.com/p/aliexpress-1005003703655237.html): ארגון ואחסון · ₪11
+- [פס לד משנה גוון](https://shoppingtimeil.com/p/aliexpress-1005007048096128.html): תאורה · ₪38
+- [שקיות זיפ קטנות](https://shoppingtimeil.com/p/aliexpress-32887851067.html): ארגון ואחסון · ₪12
+- [מנורת קריאה לספר](https://shoppingtimeil.com/p/aliexpress-1005007664059225.html): תאורה · ₪23
